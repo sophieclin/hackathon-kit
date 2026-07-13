@@ -4,6 +4,9 @@ A reusable starting point for hackathons: a working Next.js + TypeScript +
 Tailwind + shadcn/ui app, plus the prep and demo docs that actually move the
 needle on judging day.
 
+Companion iOS kit: [hackathon-kit-ios](https://github.com/sophieclin/hackathon-kit-ios)
+(SwiftUI + XcodeGen).
+
 ## Use this for a new hackathon
 
 This repo is a GitHub template — click **"Use this template"** on GitHub to
